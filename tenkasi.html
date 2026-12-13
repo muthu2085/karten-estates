@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PAV Saral, Tenkasi — Karden Estates</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="index.html" class="logo"><span class="name">Karden</span><span class="tag">ESTATES</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mainNav"><span></span></button>
+    <nav class="nav" id="mainNav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="avadi.html">Station View, Avadi</a>
+      <a href="#enquire" class="btn">Book a site visit</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+<section class="hero" style="padding-bottom:clamp(40px,7vw,72px)">
+  <div class="wrap hero-inner" style="padding-top:clamp(24px,4vw,40px)">
+    <div class="hero-copy project">
+      <p class="crumbs"><a href="index.html">Projects</a> / PAV Saral</p>
+      <p class="eyebrow">VILLA PLOTS · TENKASI</p>
+      <h1>PAV <em>Saral</em></h1>
+      <p class="lead">An approved, gated plotted community on the Tenkasi–Tirunelveli road at Melameignanapuram, near Pavoorchatram.</p>
+      <div class="chips"><span class="chip">17.47 acres</span><span class="chip">311 plots</span><span class="chip">1.37–4 cents</span><span class="chip">DTCP &amp; RERA approved</span></div>
+      <div class="price-row">
+        <div><p class="lbl">Special offer</p><p class="big">₹6.5 L<small> per cent</small></p></div>
+        <div><p class="lbl">Standard price</p><p class="strike">₹7 L per cent</p></div>
+      </div>
+      <div class="cta-row">
+        <a href="#enquire" class="btn btn-gold">Book a site visit</a>
+        <a href="#calculator" class="btn btn-outline">Price your plot</a>
+      </div>
+      <p class="fine">TN RERA: TN/33/Layout/4156/2024 [to confirm] · DTCP: [APPROVAL NO.] · Plots open: [x of 311]</p>
+    </div>
+    <div class="hero-art" role="img" aria-label="Illustrative plot layout — site photo to come">
+      <svg aria-hidden="true" viewBox="0 0 480 520" preserveAspectRatio="xMidYMid slice"><g fill="none" stroke="#2F5D4C" stroke-width="1.5"><rect x="30" y="40" width="70" height="90"/><rect x="104" y="40" width="70" height="90"/><rect x="178" y="40" width="70" height="90"/><rect x="290" y="40" width="70" height="90"/><rect x="364" y="40" width="70" height="90"/><rect x="30" y="180" width="70" height="90"/><rect x="104" y="180" width="70" height="90"/><rect x="290" y="180" width="70" height="90"/><rect x="364" y="180" width="70" height="90"/><rect x="30" y="320" width="70" height="90"/><rect x="104" y="320" width="70" height="90"/><rect x="178" y="320" width="70" height="90"/><rect x="290" y="320" width="70" height="90"/><rect x="364" y="320" width="70" height="90"/></g><rect x="178" y="180" width="70" height="90" fill="#D8B96A" opacity=".85"/><path d="M0 150h480M0 290h480M0 430h480M264 0v520" stroke="#4E7A68" stroke-width="10" opacity=".5"/><circle cx="410" cy="470" r="28" fill="#2F5D4C"/><circle cx="60" cy="470" r="20" fill="#2F5D4C"/></svg>
+      <span>Illustration · [DRONE PHOTO / LAYOUT PLAN TO COME]</span>
+    </div>
+  </div>
+</section>
+
+<section id="calculator" class="section">
+  <div class="wrap calc-inner">
+    <div class="calc-copy">
+      <p class="eyebrow">PRICE YOUR PLOT</p>
+      <h2 class="h2">How much would your plot cost?</h2>
+      <p>Plots range from 1.37 to 4 cents. Slide to a size to see the price at today's special offer of ₹6.5 lakh per cent.</p>
+      <p class="small">1 cent = 435.6 sq ft. [Registration, stamp duty and other charges — to be confirmed.]</p>
+    </div>
+    <div class="calc">
+      <label>
+        <span id="centsText">Plot size: 2.00 cents (871 sq ft)</span>
+        <input class="range" id="range" type="range" min="137" max="400" step="1" value="200" aria-label="Plot size in cents">
+      </label>
+      <div class="range-ends"><span>1.37 cents</span><span>4 cents</span></div>
+      <div class="result">
+        <div><p class="l">Plot price at offer rate</p><p class="v" id="priceText">₹13.00 L</p></div>
+        <p class="s">≈ ₹1,492 per sq ft</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section sand">
+  <div class="wrap">
+    <div class="section-head"><p class="eyebrow">WHY PAV SARAL</p><h2 class="h2">Ready to build, inside a finished community</h2></div>
+    <div class="features"><div class="feature"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg><span>40 ft blacktop roads</span></div><div class="feature"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg><span>Thamirabarani drinking-water supply</span></div><div class="feature"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg><span>Storm-water drain on every street</span></div><div class="feature"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg><span>Compound wall around the whole layout</span></div><div class="feature"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg><span>Vastu-aligned square plots</span></div><div class="feature"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg><span>24×7 CCTV security</span></div><div class="feature"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg><span>Solar street lights</span></div><div class="feature"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg><span>Avenue trees and green lawns</span></div><div class="feature"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg><span>5 years of free maintenance</span></div><div class="feature"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg><span>Soil well suited to construction</span></div><div class="feature"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg><span>Potable groundwater</span></div></div>
+    <div class="banks"><b>Home loans approved by</b><span>SBI</span><span>ICICI Bank</span><span>HDFC Bank</span><span>Axis Bank</span></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head row">
+      <div style="display:flex;flex-direction:column;gap:12px"><p class="eyebrow">AMENITIES</p><h2 class="h2">43 amenities for every age</h2></div>
+      <p class="note">Parks, play areas, courts and calm corners across the layout</p>
+    </div>
+    <div class="amenities"><span>Walking track</span><span>Aroma garden</span><span>Laughing park</span><span>Fountain</span><span>Party lawn</span><span>Senior citizen park</span><span>Gazebo seating</span><span>Wall climber</span><span>Tot lot</span><span>Sand pit</span><span>Merry-go-round</span><span>Kids rock climber</span><span>Kids doodle corner</span><span>Kids balancing bridge</span><span>Kids stepping pods</span><span>Kids monkey bars</span><span>Kids see-saw</span><span>Kids hopscotch</span><span>Kids merry-go-round</span><span>Kids circular swing</span><span>Kids trampoline</span><span>Kids cycle parking</span><span>Hammocks</span><span>Multipurpose court</span><span>Basketball post</span><span>Outdoor table tennis</span><span>Adult swing</span><span>Joggers track</span><span>Giant board game</span><span>Concession kiosk</span><span>Beach volleyball</span><span>Solar cycling</span><span>Pets play zone</span><span>Gully cricket</span><span>Kabaddi court</span><span>Family lawn</span><span>Yoga lawn</span><span>Zen garden and meditation zone</span><span>Reflexology pathway</span><span>Meandering walkway</span><span>Group light seating</span><span>Event lawn</span><span>Grilling area</span></div>
+  </div>
+</section>
+
+<section class="section dark">
+  <div class="wrap loc-inner">
+    <div class="loc-copy">
+      <div><p class="eyebrow">LOCATION</p><h2 class="h2" style="margin-top:12px">On the Tenkasi–Tirunelveli highway</h2></div>
+      <div class="dist"><div><span>Bell Hospital</span><b>2 min</b></div><div><span>Esakki Vidyashram CBSE School</span><b>4 min</b></div><div><span>Shanthi Multi-Speciality Hospital</span><b>4 min</b></div><div><span>Dr. Arul Hospital</span><b>4 min</b></div><div><span>Pavoorchatram Railway Station</span><b>5 min</b></div><div><span>Shalom Matriculation Hr. Sec. School</span><b>5 min</b></div><div><span>Zoho office, Tenkasi</span><b>8 min</b></div><div><span>M.S.P. Velayutha Nadar Lakshmithaiammal College</span><b>8 min</b></div><div><span>Old Courtallam</span><b>10 min</b></div><div><span>Courtallam Falls</span><b>15 min</b></div><div><span>Sri Parasakthi College for Women</span><b>15 min</b></div><div><span>Sri Parasakthi Vidyalaya CBSE</span><b>15 min</b></div></div>
+      <p class="fine">Drive times as published in the project brochure. [Distances to be verified before launch.]</p>
+    </div>
+    <div class="map-ph tall" role="img" aria-label="Map placeholder">[GOOGLE MAP PIN]</div>
+  </div>
+</section>
+
+<section class="section tight sand">
+  <div class="wrap" style="display:flex;flex-direction:column;gap:24px">
+    <h2 class="h2" style="font-size:clamp(28px,4vw,40px)">Approvals &amp; documents</h2>
+    <div class="approvals"><div class="approval"><p>TN RERA registration</p><p>TN/33/Layout/4156/2024 [to confirm]</p></div><div class="approval"><p>DTCP layout approval</p><p>[APPROVAL NO.]</p></div><div class="approval"><p>Promoter</p><p>[PAV — REGISTERED ENTITY NAME]</p></div><div class="approval"><p>Layout plan</p><p>[DOWNLOAD — PDF to come]</p></div></div>
+  </div>
+</section>
+
+<section id="enquire" class="section dark">
+  <div class="wrap contact-inner">
+    <div class="enquire-copy">
+      <h2 class="h2">Visit PAV Saral</h2>
+      <p style="font-size:clamp(16px,1.5vw,17px);line-height:1.7;color:#D7DED9">Tell us the plot size you have in mind. We'll share open plots and arrange your site visit.</p>
+      <p>Call [MAIN NUMBER] · WhatsApp [NUMBER]</p>
+    </div>
+    <form class="card-form">
+      <label class="field">Your name<input class="kd-input" type="text" name="name" autocomplete="name"></label>
+      <label class="field">Phone number<input class="kd-input" type="tel" name="phone" autocomplete="tel" inputmode="tel"></label>
+      <label class="field">Plot size<select class="kd-input" name="size"><option>Under 2 cents</option><option>2–3 cents</option><option>3–4 cents</option><option>Not sure yet</option></select></label>
+      <label class="field">Preferred visit date<input class="kd-input" type="date" name="date"></label>
+      <button type="button" class="submit">Book my site visit</button>
+    </form>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap footer-inner">
+    <div class="footer-brand"><p class="n">Karden <small>ESTATES</small></p></div>
+    <p class="disclaimer">A Karden Estates project, promoted by [PAV — REGISTERED ENTITY NAME]. Illustrations are indicative. Prices, offers and availability are subject to change; please confirm with our team.</p>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+<script>
+(function(){
+  var r=document.getElementById('range'),a=document.getElementById('centsText'),p=document.getElementById('priceText');
+  function upd(){
+    var c=Number(r.value)/100,price=c*650000;
+    a.textContent='Plot size: '+c.toFixed(2)+' cents ('+Math.round(c*435.6).toLocaleString('en-IN')+' sq ft)';
+    p.textContent=price>=1e7?'₹'+(price/1e7).toFixed(2)+' Cr':'₹'+(price/1e5).toFixed(2)+' L';
+  }
+  r.addEventListener('input',upd);r.addEventListener('change',upd);upd();
+})();
+</script>
+</body>
+</html>
